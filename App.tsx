@@ -6,38 +6,40 @@ import FloralBackground from './components/FloralBackground';
 import PhotoSection from './components/PhotoSection';
 import { SlideContent, ProposalStep } from './types';
 
+// --- IMAGE SOURCES SECTION ---
+// Replace the placeholder text inside quotes with your actual image links.
 const PHOTOS: SlideContent[] = [
   {
     id: 1,
-    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira1.jpg",
+    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira1.jpg", // img 1
     title: "Elegance",
     description: "The way you carry yourself with such effortless grace... it's like a masterpiece in motion. Simply mesmerizing, Cemira.",
     bgClass: ""
   },
   {
     id: 2,
-    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira2.jpg",
+    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira2.jpg", // img 2
     title: "Radiance",
     description: "Your smile doesn't just brighten a room, it warms the soul. You are the celebration itself.",
     bgClass: ""
   },
   {
     id: 3,
-    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira3.jpg",
+    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira3.jpg", // img 3
     title: "Vibrance",
     description: "There is an energy in your presence that makes every moment feel more alive. You are pure magic.",
     bgClass: ""
   },
   {
     id: 4,
-    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira4.jpg",
+    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira4.jpg", // img 4
     title: "Nature",
     description: "Amongst the beauty of the world, you stand out as the most rare and precious creation.",
     bgClass: ""
   },
   {
     id: 5,
-    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira5.jpg",
+    imageUrl: "https://raw.githubusercontent.com/fostermartin/img-host/main/cemira5.jpg", // img 5
     title: "Grace",
     description: "Your kindness and depth of heart are what I admire most. You are truly one of a kind.",
     bgClass: ""
